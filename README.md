@@ -15,7 +15,7 @@ Three mathematical models of increasing complexity are developed and implemented
 - **`Model_1_Lotka_Volterra.nb`:** Mathematical modelling, simulation and analysis of Model 1.
 - **`Model_2_Resource_Limited.nb`:** Mathematical modelling, simulation and analysis of Model 2.
 - **`Model_3_Seasonal.nb`:** Mathematical modelling, simulation and analysis of Model 3.
-- **`Report.pdf`:** Final report containing the modelling methodology, mathematical analysis, simulation results, comparative discussion and conclusion.
+- **`DESE71019 Final Report.pdf`:** Final report containing the modelling methodology, mathematical analysis, simulation results, comparative discussion and conclusion.
 
 ## 4. Software Requirements
 All models are implemented using Wolfram Mathematica and the Wolfram Language.
